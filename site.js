@@ -31,8 +31,7 @@ window.addEventListener('DOMContentLoaded',()=>{
     const toggle=document.querySelector('.langToggle');if(toggle){toggle.textContent=lang==='tr'?'ENG':'TR';toggle.setAttribute('aria-label',lang==='tr'?'Switch to English':'Türkçeye geç');}
   };
 
-  document.querySelector('.langToggle')?.addEventListener('click',()=>applyLanguage(currentLang==='tr'?'en':'tr'));
-  applyLanguage('tr');
+  applyLanguage(new URLSearchParams(location.search).get('lang')==='en'?'en':'tr');
   setTimeout(()=>document.querySelector('main').classList.add('loaded'),180);
 
   const flight=document.querySelector('.flightSystem');
