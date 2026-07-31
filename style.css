@@ -47,3 +47,44 @@ footer{background:radial-gradient(circle at 75% 40%,rgba(56,242,208,.08),transpa
     letter-spacing:.015em
   }
 }
+
+.mobileGate{display:none}
+@media(max-width:850px){
+  main{position:relative}
+  .mobileGate{min-height:100svh;display:flex;position:relative;overflow:hidden;flex-direction:column;align-items:center;justify-content:space-between;padding:44px 22px 34px;background:radial-gradient(circle at 50% 48%,rgba(56,242,208,.12),transparent 32%),radial-gradient(circle at 12% 18%,#fff 0 1px,transparent 2px),radial-gradient(circle at 83% 24%,rgba(56,242,208,.8) 0 1px,transparent 2px),radial-gradient(circle at 24% 78%,rgba(255,255,255,.75) 0 1px,transparent 2px),radial-gradient(circle at 90% 72%,#fff 0 1px,transparent 2px),#05090b;border-bottom:1px solid var(--line);transition:opacity .5s,filter .5s}
+  .mobileGate:before,.mobileGate:after{content:"";position:absolute;pointer-events:none}
+  .mobileGate:before{inset:18px;border:1px solid rgba(56,242,208,.18);clip-path:polygon(0 0,28% 0,28% 1px,72% 1px,72% 0,100% 0,100% 28%,calc(100% - 1px) 28%,calc(100% - 1px) 72%,100% 72%,100% 100%,72% 100%,72% calc(100% - 1px),28% calc(100% - 1px),28% 100%,0 100%,0 72%,1px 72%,1px 28%,0 28%)}
+  .mobileGate:after{width:66vw;height:66vw;max-width:310px;max-height:310px;top:48%;left:50%;transform:translate(-50%,-50%);border:1px dashed rgba(56,242,208,.16);border-radius:50%;animation:rotate 18s linear infinite}
+  .gateTop,.gateBottom,.scannerModule{position:relative;z-index:2;width:100%}
+  .gateTop{text-align:center}
+  .gateEyebrow,.scanStatus,.gateBottom{font:9px/1.5 monospace;letter-spacing:.17em;color:var(--cyan)}
+  .gateTop h1{margin:18px 0 8px;font:800 clamp(34px,10vw,54px)/.94 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.02em}
+  .gateTop h1 span{display:block;color:var(--cyan)}
+  .gateSub{margin:0;color:var(--muted);font:10px/1.6 monospace;letter-spacing:.1em}
+  .scannerModule{display:flex;flex-direction:column;align-items:center;gap:18px}
+  .scanPad{width:218px;height:252px;position:relative;border:0;background:transparent;color:inherit;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+  .scanFrame{position:absolute;inset:0;border:1px solid #294047;background:linear-gradient(180deg,rgba(56,242,208,.035),rgba(56,242,208,.015));clip-path:polygon(0 0,82% 0,100% 16%,100% 100%,18% 100%,0 84%)}
+  .scanFrame:before,.scanFrame:after{content:"";position:absolute;width:34px;height:34px;border-color:var(--cyan);opacity:.8}
+  .scanFrame:before{left:10px;top:10px;border-left:2px solid;border-top:2px solid}
+  .scanFrame:after{right:10px;bottom:10px;border-right:2px solid;border-bottom:2px solid}
+  .fingerprint{position:absolute;inset:30px 24px;display:grid;place-items:center;border-radius:48% 48% 42% 42%;filter:drop-shadow(0 0 8px rgba(56,242,208,.18))}
+  .fingerprint span{position:absolute;border:2px solid rgba(56,242,208,.58);border-bottom-color:transparent;border-radius:50% 50% 44% 44%}
+  .fingerprint span:nth-child(1){width:142px;height:176px}
+  .fingerprint span:nth-child(2){width:116px;height:150px}
+  .fingerprint span:nth-child(3){width:90px;height:124px}
+  .fingerprint span:nth-child(4){width:64px;height:98px}
+  .fingerprint span:nth-child(5){width:38px;height:70px}
+  .scanBeam{position:absolute;left:18px;right:18px;top:28px;height:2px;opacity:0;background:var(--cyan);box-shadow:0 0 8px 2px var(--cyan),0 0 34px 8px rgba(56,242,208,.3)}
+  .scanHint{position:absolute;bottom:17px;left:0;right:0;font:8px monospace;letter-spacing:.14em;color:var(--muted)}
+  .scanStatus{text-align:center;min-height:14px}
+  .gateBottom{display:flex;justify-content:space-between;color:var(--muted);font-size:8px}
+  .scanning .scanBeam{opacity:1;animation:biometricSweep 1.35s cubic-bezier(.45,0,.55,1) infinite}
+  .scanning .fingerprint{animation:fingerprintPulse .6s ease-in-out infinite alternate}
+  .verified .scanFrame{border-color:var(--cyan);box-shadow:inset 0 0 28px rgba(56,242,208,.08),0 0 22px rgba(56,242,208,.08)}
+  .verified .fingerprint span{border-color:var(--cyan);border-bottom-color:transparent}
+  .verified .scanBeam{animation:none;top:50%;opacity:.7}
+  .unlocked{opacity:.2;filter:blur(4px)}
+}
+@keyframes biometricSweep{0%{top:28px;opacity:.35}50%{opacity:1}100%{top:218px;opacity:.35}}
+@keyframes fingerprintPulse{to{filter:drop-shadow(0 0 13px rgba(56,242,208,.55));transform:scale(1.025)}}
+@media(prefers-reduced-motion:reduce){.scanBeam,.fingerprint{animation:none!important}}
