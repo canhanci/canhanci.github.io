@@ -28,7 +28,7 @@ window.addEventListener('DOMContentLoaded',()=>{
     html('.systemsTitle h2',c.systemsTitle);text('.systemsTitle p',c.systemsIntro);document.querySelectorAll('.systemCard').forEach((el,i)=>{el.querySelector(':scope>span').textContent=c.sysCodes[i];el.querySelector(':scope>b').textContent=c.cards[i][0];el.querySelector('h3').textContent=c.cards[i][1];el.querySelector('p').textContent=c.cards[i][2];});
     html('.missionDial span',c.missionLabel);document.querySelectorAll('.missionList article').forEach((el,i)=>{el.querySelector('time').textContent=c.missions[i][0];el.querySelector('h3').textContent=c.missions[i][1];el.querySelector('p').textContent=c.missions[i][2];el.querySelector(':scope>span').textContent=c.missions[i][3];});
     text('.footerCode',c.footerCode);html('footer h2',c.footerTitle);text('.footerLine a',c.linkedin);
-    const toggle=document.querySelector('.langToggle');if(toggle){toggle.textContent=lang==='tr'?'ENG':'TR';toggle.setAttribute('aria-label',lang==='tr'?'Switch to English':'Türkçeye geç');}
+    const toggle=document.querySelector('.langToggle');if(toggle){toggle.textContent=lang==='tr'?'ENG':'TR';toggle.href=lang==='tr'?'?lang=en':'./';toggle.setAttribute('aria-label',lang==='tr'?'Switch to English':'Türkçeye geç');}
   };
 
   applyLanguage(new URLSearchParams(location.search).get('lang')==='en'?'en':'tr');
