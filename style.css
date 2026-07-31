@@ -26,6 +26,10 @@ footer{background:radial-gradient(circle at 75% 40%,rgba(56,242,208,.08),transpa
 
 /* Mobile browsers can fragment large outlined glyphs into overlapping boxes. */
 @media(max-width:850px){
+  .hero h1,.systemsTitle h2,footer h2{
+    letter-spacing:-.012em;
+    line-height:.96
+  }
   .hero h1 span{
     color:rgba(237,245,244,.78);
     -webkit-text-stroke:0 transparent;
@@ -39,6 +43,7 @@ footer{background:radial-gradient(circle at 75% 40%,rgba(56,242,208,.08),transpa
   .systemCard>b{
     color:rgba(56,242,208,.28);
     -webkit-text-stroke:0 transparent;
-    text-shadow:none
+    text-shadow:none;
+    letter-spacing:.015em
   }
 }
