@@ -23,3 +23,22 @@ footer{background:radial-gradient(circle at 75% 40%,rgba(56,242,208,.08),transpa
 .starField i:nth-child(1){left:8%;top:18%}.starField i:nth-child(2){left:18%;top:72%;animation-delay:.4s}.starField i:nth-child(3){left:31%;top:28%;animation-delay:1.1s}.starField i:nth-child(4){left:44%;top:82%;animation-delay:.7s}.starField i:nth-child(5){left:57%;top:12%;animation-delay:1.5s}.starField i:nth-child(6){left:68%;top:64%;animation-delay:.2s}.starField i:nth-child(7){left:79%;top:32%;animation-delay:1.8s}.starField i:nth-child(8){left:91%;top:78%;animation-delay:.9s}.starField i:nth-child(9){left:12%;top:48%;background:var(--cyan)}.starField i:nth-child(10){left:52%;top:55%;background:var(--cyan);animation-delay:1.2s}.starField i:nth-child(11){left:84%;top:14%;width:2px;height:2px}.starField i:nth-child(12){left:38%;top:8%;width:2px;height:2px}
 @keyframes twinkle{from{opacity:.35}to{opacity:1}}@keyframes starPulse{from{opacity:.18;transform:scale(.6)}to{opacity:1;transform:scale(1.5)}}
 .idData{grid-template-columns:repeat(2,1fr)}
+
+/* Mobile browsers can fragment large outlined glyphs into overlapping boxes. */
+@media(max-width:850px){
+  .hero h1 span{
+    color:rgba(237,245,244,.78);
+    -webkit-text-stroke:0 transparent;
+    text-shadow:0 0 24px rgba(237,245,244,.08)
+  }
+  .systemsTitle h2 span,footer h2 span{
+    color:rgba(56,242,208,.84);
+    -webkit-text-stroke:0 transparent;
+    text-shadow:0 0 24px rgba(56,242,208,.12)
+  }
+  .systemCard>b{
+    color:rgba(56,242,208,.28);
+    -webkit-text-stroke:0 transparent;
+    text-shadow:none
+  }
+}
