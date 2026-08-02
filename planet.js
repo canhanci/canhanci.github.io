@@ -33,7 +33,7 @@
     const loc=gl.getAttribLocation(program,'p');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);
     const turn=gl.getUniformLocation(program,'turn');gl.uniform3f(gl.getUniformLocation(program,'lightDir'),-.55,.45,.8);
     const texture=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,texture);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
-    const image=new Image();image.src=canvas.dataset.planet==='mars'?'assets/mars-map.jpg':'assets/blue-map.jpg';
+    const image=new Image();image.src=canvas.dataset.planet==='mars'?'assets/mars-map-v2.jpg':'assets/blue-map-v2.jpg';
     let ready=false;image.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,texture);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,image);gl.generateMipmap(gl.TEXTURE_2D);ready=true};
     const speed=canvas.dataset.planet==='mars'?.000018:-.000014;
     function frame(time){
