@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=32">
+  <link rel="stylesheet" href="style.css?v=33">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta property="og:type" content="website">
   <meta property="og:title" content="YCH SPACE — Yusuf Can Hancı">
@@ -31,7 +31,7 @@
 
   <main>
     <section class="hero panel planetScene" id="top">
-      <div class="spaceImage marsImage" aria-hidden="true"></div>
+      <canvas class="spaceImage marsImage" data-planet="mars" aria-hidden="true"></canvas>
       <div class="heroContent reveal">
         <p class="eyebrow" data-tr="HAVACILIK · OTONOM SİSTEMLER · MÜHENDİSLİK" data-en="AEROSPACE · AUTONOMOUS SYSTEMS · ENGINEERING">HAVACILIK · OTONOM SİSTEMLER · MÜHENDİSLİK</p>
         <h1>YCH SPACE</h1>
@@ -69,7 +69,7 @@
     </section>
 
     <section class="founder panel planetScene" id="founder">
-      <div class="spaceImage blueImage" aria-hidden="true"></div>
+      <canvas class="spaceImage blueImage" data-planet="blue" aria-hidden="true"></canvas>
       <div class="founderCopy reveal">
         <div class="sectionNumber">03 / FOUNDER</div>
         <p class="label" data-tr="YCH SPACE'İN ARKASINDA" data-en="BEHIND YCH SPACE">YCH SPACE'İN ARKASINDA</p>
@@ -87,6 +87,7 @@
       <footer><span>YCH SPACE © 2026</span><span>FOUNDED BY YUSUF CAN HANCI</span></footer>
     </section>
   </main>
+  <script src="planet.js?v=1"></script>
   <script src="site.js?v=20"></script>
 </body>
 </html>

@@ -11,14 +11,8 @@ a{color:inherit;text-decoration:none}button{font:inherit}
 .panel{position:relative;min-height:100svh;padding:120px 6vw 70px;overflow:hidden;background:#000}
 .planetScene{isolation:isolate;background:radial-gradient(circle at 80% 35%,#111 0,#000 48%)}
 .planetScene:after{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;background:linear-gradient(90deg,#000 0%,rgba(0,0,0,.84) 29%,transparent 68%)}
-.spaceImage{position:absolute;z-index:-2;width:min(62vw,900px);aspect-ratio:1;border-radius:50%;overflow:hidden;background:#080808;box-shadow:0 0 80px rgba(255,255,255,.045)}
-.spaceImage:before,.spaceImage:after{content:"";position:absolute;inset:0;border-radius:50%}
-.spaceImage:before{inset:-8%;background-repeat:repeat-x;background-size:auto 116%;will-change:background-position}
-.spaceImage:after{pointer-events:none;background:radial-gradient(circle at 34% 28%,transparent 0 28%,rgba(0,0,0,.12) 50%,rgba(0,0,0,.88) 88%,#000 100%)}
-.marsImage{right:-5vw;top:9%}.marsImage:before{background-image:url("assets/mars-hero.png");background-position:72% 50%;animation:marsSurface 72s linear infinite}
-.blueImage{left:-9vw;top:10%}.blueImage:before{background-image:url("assets/blue-planet.png");background-position:24% 50%;animation:blueSurface 88s linear infinite}
-@keyframes marsSurface{from{background-position:72% 50%}to{background-position:172% 50%}}
-@keyframes blueSurface{from{background-position:124% 50%}to{background-position:24% 50%}}
+.spaceImage{position:absolute;z-index:-2;width:min(62vw,900px);aspect-ratio:1;display:block;filter:drop-shadow(0 0 42px rgba(255,255,255,.07));pointer-events:none}
+.marsImage{right:-5vw;top:9%}.blueImage{left:-9vw;top:10%}
 .hero{display:flex;align-items:center}.heroContent{position:relative;z-index:2;width:min(620px,48vw)}
 .eyebrow,.sectionNumber,.label,.nextContent>p{font-size:9px;font-weight:700;letter-spacing:.2em;color:#c7c7c7}
 .hero h1{font:700 clamp(64px,8.8vw,138px)/.86 "Space Grotesk",sans-serif;letter-spacing:-.045em;margin:30px 0 32px;white-space:nowrap}
@@ -45,7 +39,7 @@ footer{display:flex;justify-content:space-between;border-top:1px solid var(--lin
   .nav{height:66px;padding:0 20px;grid-template-columns:1fr auto}.nav nav{display:none}
   .panel{padding:95px 22px 50px}
   .planetScene:after{background:linear-gradient(180deg,rgba(0,0,0,.04),rgba(0,0,0,.22) 42%,#000 82%)}
-  .spaceImage{width:112vw;top:12%;background-size:auto 132%}.marsImage{right:-43vw}.blueImage{left:-42vw}
+  .spaceImage{width:112vw;top:12%}.marsImage{right:-43vw}.blueImage{left:-42vw}
   .hero{min-height:790px;align-items:flex-end}.heroContent{width:100%;padding-bottom:30px}.hero h1{font-size:clamp(58px,18vw,86px);line-height:.92;white-space:normal}.heroLine{font-size:14px}
   .heroMeta{display:none}
   .statement{display:block;min-height:auto;padding-top:100px;padding-bottom:100px}.statementCopy{margin-top:70px}.statement h2{font-size:clamp(44px,13vw,66px);line-height:1;margin-bottom:50px}
@@ -55,4 +49,4 @@ footer{display:flex;justify-content:space-between;border-top:1px solid var(--lin
   .founder{min-height:820px;align-items:flex-end}.founder:after{background:linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.25) 45%,#000 80%)}.founderCopy{width:100%;padding-bottom:20px}.founderCopy .sectionNumber{margin-bottom:40px}.founderCopy h2{font-size:clamp(46px,14vw,68px);line-height:.98}
   .next{min-height:620px}.nextContent h2{font-size:clamp(48px,14vw,72px);line-height:1}footer{gap:25px;line-height:1.5}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.spaceImage:before,.reveal{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
