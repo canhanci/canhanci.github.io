@@ -121,7 +121,7 @@ footer{flex-wrap:wrap;gap:16px}
 .flow g{transform-origin:center;animation:drift 23s ease-in-out infinite alternate}
 .flow g:last-child{animation-duration:32s;animation-direction:alternate-reverse}
 @keyframes drift{from{transform:translate(-2%,4%) rotate(-4deg) scale(1.08)}to{transform:translate(3%,-5%) rotate(6deg) scale(1.13)}}
-@media(prefers-reduced-motion:reduce){.flow g{animation:none}}
+@media(max-width:820px),(pointer:coarse),(prefers-reduced-motion:reduce){.flow g{animation:none}}
 @media(max-width:820px){.story{grid-template-columns:1fr;gap:30px}#work{padding:120px 0;min-height:720px}#work h2{font-size:clamp(45px,10vw,70px)}#work p{font-size:19px}#work:after{background:linear-gradient(#060709,#02040944 20%,#020409aa 55%,#060709)}}
 h1{display:grid;place-items:center;min-height:1.05em}h1 svg{display:block;width:min(100%,43vw,656px);height:auto;transform:translateY(clamp(-58px,-5svh,-24px))}@media(max-width:760px){h1 svg{width:76%;transform:translateY(clamp(-40px,-4svh,-22px))}}
 .brand svg{display:block;width:clamp(136px,15vw,204px);height:auto}@media(max-width:620px){.brand svg{width:clamp(102px,34vw,146px)}}
